@@ -7,7 +7,7 @@ import { allUsersRoute, host } from "../utils/APIRoutes";
 import ChatContainer from "../components/ChatContainer";
 import Contacts from "../components/Contacts";
 import Welcome from "../components/Welcome";
-import { host } from "../utils/APIRoutes";
+// import { host } from "../utils/APIRoutes";
 
 export default function Chat() {
   const navigate = useNavigate();
@@ -67,7 +67,9 @@ useEffect(() => {
     }
   };
   s.on("connect_error", onError);
-
+    console.log("token present:", !!localStorage.getItem("chat-app-token"));
+  s.on("connect", () => console.log("socket connected:", s.id));
+  s.on("connect_error", (err) => console.log("socket error:", err.message));
   setSocketReady(true);
 
   return () => {
