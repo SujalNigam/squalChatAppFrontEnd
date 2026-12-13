@@ -67,9 +67,9 @@ useEffect(() => {
     }
   };
   s.on("connect_error", onError);
-    console.log("token present:", !!localStorage.getItem("chat-app-token"));
-  s.on("connect", () => console.log("socket connected:", s.id));
-  s.on("connect_error", (err) => console.log("socket error:", err.message));
+  //   console.log("token present:", !!localStorage.getItem("chat-app-token"));
+  // s.on("connect", () => console.log("socket connected:", s.id));
+  // s.on("connect_error", (err) => console.log("socket error:", err.message));
   setSocketReady(true);
 
   return () => {
