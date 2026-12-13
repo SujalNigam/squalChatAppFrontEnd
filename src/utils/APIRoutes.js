@@ -1,6 +1,6 @@
 // export const host = "http://localhost:5000";
 // require('dotenv').config();
-export const host = process.env.HOST;
+export const host = process.env.REACT_APP_HOST;
 // export const host = ;
 export const loginRoute = `${host}/api/auth/login`;
 export const registerRoute = `${host}/api/auth/register`;
