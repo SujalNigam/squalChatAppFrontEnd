@@ -1,5 +1,5 @@
 // export const host = "http://localhost:5000";
-require('dotenv').config();
+// require('dotenv').config();
 export const host = process.env.HOST;
 // export const host = ;
 export const loginRoute = `${host}/api/auth/login`;
